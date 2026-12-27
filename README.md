@@ -10,7 +10,8 @@ Open `index.html` in a modern browser, or run `python -m http.server 8000` and o
 
 - Responsive CSS and mobile navigation
 - Interactive project category filters and project details
-- Clean, light professional layout with a concise profile summary and reduced-motion support
+- Dark terminal-inspired design with accessible navigation and reduced-motion support
+- Interactive portfolio terminal with local, read-only profile commands (no shell execution)
 - No external dependencies, trackers, live scanning or credentials
 
 Linked public repositories contain their own source; private projects are described without exposing code.
